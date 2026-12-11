@@ -7,9 +7,9 @@
   --panel-border: rgba(144, 169, 214, 0.18);
   --text: #eef4ff;
   --muted: #9aacca;
-  --accent: #4fd1c5;
+  --accent: #14b8a6;
   --accent-strong: #7ca7ff;
-  --accent-soft: rgba(79, 209, 197, 0.14);
+  --accent-soft: rgba(20, 184, 166, 0.14);
   --danger: #ff6b7d;
   --danger-soft: rgba(255, 107, 125, 0.14);
   --warning: #f0b35f;
@@ -38,7 +38,7 @@ body {
   min-height: 100vh;
   color: var(--text);
   background:
-    radial-gradient(circle at 0% 0%, rgba(79, 209, 197, 0.18), transparent 28%),
+    radial-gradient(circle at 0% 0%, rgba(20, 184, 166, 0.18), transparent 28%),
     radial-gradient(circle at 100% 0%, rgba(124, 167, 255, 0.18), transparent 22%),
     radial-gradient(circle at 50% 100%, rgba(240, 179, 95, 0.08), transparent 24%),
     linear-gradient(180deg, #08111f 0%, #07101b 48%, #050a13 100%);
@@ -346,8 +346,8 @@ textarea {
 
 .btn-primary {
   color: #04131a;
-  background: linear-gradient(135deg, var(--accent) 0%, #8fe9df 100%);
-  box-shadow: 0 12px 28px rgba(79, 209, 197, 0.24);
+  background: linear-gradient(135deg, var(--accent) 0%, #72d4ca 100%);
+  box-shadow: 0 12px 28px rgba(20, 184, 166, 0.24);
 }
 
 .btn-secondary {
@@ -500,8 +500,8 @@ textarea {
 .input:focus,
 .select:focus,
 .textarea:focus {
-  border-color: rgba(79, 209, 197, 0.58);
-  box-shadow: 0 0 0 4px rgba(79, 209, 197, 0.12);
+  border-color: rgba(20, 184, 166, 0.58);
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.12);
   background: rgba(4, 12, 24, 0.76);
 }
 
