@@ -1,21 +1,24 @@
-<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Matarchive: ein Archivkarton mit Deckel und Griff, vorne zwei Pfeile hoch und runter (Archiv und Abgleich). Icon system (Matthix.Apps proposals/icon-system): main colour #14B8A6. -->
   <defs>
-    <linearGradient id="g1" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4FD1C5"/>
-      <stop offset="1" stop-color="#7CA7FF"/>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#43BCA3"/>
+      <stop offset="1" stop-color="#037A6D"/>
     </linearGradient>
-    <linearGradient id="g2" x1="52" y1="44" x2="200" y2="212" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0F1A31"/>
-      <stop offset="1" stop-color="#09111F"/>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E1F5F1"/>
     </linearGradient>
+    <filter id="lift" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#043630" flood-opacity="0.4"/>
+    </filter>
   </defs>
-  <rect x="18" y="18" width="220" height="220" rx="58" fill="url(#g1)"/>
-  <rect x="34" y="34" width="188" height="188" rx="46" fill="url(#g2)" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
-  <path d="M70 96C70 86.0589 78.0589 78 88 78H168C177.941 78 186 86.0589 186 96V160C186 169.941 177.941 178 168 178H88C78.0589 178 70 169.941 70 160V96Z" fill="rgba(255,255,255,0.04)" stroke="url(#g1)" stroke-width="4"/>
-  <path d="M82 102H174" stroke="rgba(255,255,255,0.18)" stroke-width="4" stroke-linecap="round"/>
-  <path d="M82 126H174" stroke="rgba(255,255,255,0.18)" stroke-width="4" stroke-linecap="round"/>
-  <path d="M82 150H138" stroke="rgba(255,255,255,0.18)" stroke-width="4" stroke-linecap="round"/>
-  <path d="M92 162L128 126L164 162" stroke="url(#g1)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M96 90L128 122L160 90" stroke="url(#g1)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#tile)"/>
+  <g fill="url(#paper)" filter="url(#lift)">
+  <rect x="50" y="56" width="156" height="38" rx="13"/>
+  <rect x="62" y="102" width="132" height="98" rx="16"/>
+  </g>
+  <rect x="104" y="116" width="48" height="12" rx="6" fill="#055A50" fill-opacity="0.72"/>
+  <path d="M108 182V146M95 158L108 145L121 158" fill="none" stroke="#055A50" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 145V181M135 169L148 182L161 169" fill="none" stroke="#055A50" stroke-opacity="0.4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
-
